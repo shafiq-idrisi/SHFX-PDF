@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF to JPG | SHFX PDF Tools</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .tool-container {
+            max-width: 650px;
+            margin: 50px auto;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .upload-box {
+            border: 2px dashed #8b5cf6;
+            border-radius: 15px;
+            padding: 35px 20px;
+            margin: 25px 0;
+        }
+
+        .upload-box input {
+            margin-top: 15px;
+        }
+
+        #pageList {
+            text-align: left;
+            margin: 20px 0;
+        }
+
+        #status {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="tool-container">
+
+        <h1>PDF to JPG</h1>
+        <p>Convert PDF pages into JPG images easily.</p>
+
+        <div class="upload-box">
+            <h3>Select your PDF file</h3>
+            <input type="file" id="pdfFile" accept="application/pdf">
+        </div>
+
+        <div id="pageList"></div>
+
+        <button id="convertBtn" class="main-btn" disabled>
+            Convert to JPG
+        </button>
+
+        <p id="status"></p>
+
+        <a href="index.html" class="back-link">← Back to Home</a>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+    <script>
+        pdfjsLib.GlobalWorkerOptions.workerSrc =
+            "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+    </script>
+
+    <script src="pdf-to-jpg.js"></script>
+
+</body>
+</html>

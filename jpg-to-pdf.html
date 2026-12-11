@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JPG to PDF - SHFX</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .jpg-container {
+            max-width: 750px;
+            margin: 70px auto;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .upload-box {
+            margin: 30px 0;
+            padding: 45px 20px;
+            border: 2px dashed #8055ed;
+            border-radius: 15px;
+            background: #1b1b2d;
+        }
+
+        .upload-box input {
+            margin-top: 20px;
+            max-width: 100%;
+        }
+
+        .image-list {
+            margin: 20px 0;
+            color: #c5c5d6;
+            line-height: 2;
+            overflow-wrap: anywhere;
+        }
+
+        .convert-btn {
+            background: #8055ed;
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            border-radius: 9px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .convert-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        #status {
+            margin-top: 20px;
+            color: #b49aff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon">S</span>
+            SHFX
+        </div>
+        <a href="index.html" class="back-link">← Back to Home</a>
+    </header>
+
+    <main class="jpg-container">
+
+        <span class="tagline">SHFX PDF TOOLS</span>
+
+        <h1 style="margin: 20px 0;">JPG to PDF</h1>
+
+        <p style="color: #aaaabd;">
+            Convert multiple images into one PDF document.
+        </p>
+
+        <div class="upload-box">
+            <h2>Select JPG Images</h2>
+
+            <p style="color: #aaaabd; margin-top: 10px;">
+                Choose one or more JPG or PNG images.
+            </p>
+
+            <input
+                type="file"
+                id="imageFiles"
+                accept="image/jpeg,image/png"
+                multiple
+            >
+        </div>
+
+        <div class="image-list" id="imageList">
+            No images selected.
+        </div>
+
+        <button class="convert-btn" id="convertBtn" disabled>
+            Convert to PDF
+        </button>
+
+        <p id="status" role="status" aria-live="polite"></p>
+
+        <a href="index.html" class="back-link">
+            ← Return to SHFX Homepage
+        </a>
+
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.2/jspdf.umd.min.js"></script>
+    <script src="jpg-to-pdf.js"></script>
+
+</body>
+</html>
